@@ -1,0 +1,46 @@
+# ==============================================================
+# Habit Tracker — Requirements
+# ==============================================================
+# Python 3.8 or higher is required to run this project.
+#
+# USAGE:
+#   Install all dependencies:
+#       pip install -r requirements.txt
+#
+#   Install dev/test dependencies only:
+#       pip install -r requirements-dev.txt
+# ==============================================================
+
+
+# --------------------------------------------------------------
+# Runtime Dependencies
+# --------------------------------------------------------------
+# This project relies exclusively on the Python standard library.
+# The following modules are used but require no installation:
+#
+#   sqlite3   — local database persistence (habits.db)
+#   datetime  — tracking habit completion timestamps
+#   typing    — type hints (List, Dict, Optional)
+#
+# No third-party packages are required to run the application.
+
+
+# --------------------------------------------------------------
+# Testing Dependencies
+# --------------------------------------------------------------
+pytest>=7.0.0
+
+
+# --------------------------------------------------------------
+# Optional Development Tools
+# --------------------------------------------------------------
+# Uncomment any of the following to enable additional tooling:
+
+# Code formatter — enforces consistent code style
+# black>=23.0.0
+
+# Linter — checks for code quality and style violations
+# flake8>=6.0.0
+
+# Type checker — validates type hints across all modules
+# mypy>=1.0.0
